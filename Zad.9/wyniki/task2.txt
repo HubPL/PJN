@@ -1,0 +1,16 @@
+$ python main.py --task 2
+=== Zadanie 2 ===
+
+
+> Entering new AgentExecutor chain...
+/private/tmp/claude-501/s/043245061455/scratchpad/venvB/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+Invoking: `call-tool` with `{}`
+
+
+I am calling someone
+None[{'type': 'text', 'text': 'Who is your mom? Please provide her name or phone number so I can call her.', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3tgD/fQhpvKzH04Y+UHcxIwdw0z8a+VoB1sJhiMmSfJa6sC0NVdwnpfBwrh28gHsHZNd0DhEZMQ9RNgTLUbxTfMdmIKXret9jJG0WI6Hc5x3ODsPlIYWYduG0XcOkoLkiLu8uRzsIKSjZYTSIs5xppz2ILSSbBf5B9mOxG3eCKrQFfteQ/U8KFNY6mj7STg2qbTRUs+HMHFkuSIyT0='}}]
+
+> Finished chain.
+{'question': 'Call my mom', 'output': [{'type': 'text', 'text': 'Who is your mom? Please provide her name or phone number so I can call her.', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3tgD/fQhpvKzH04Y+UHcxIwdw0z8a+VoB1sJhiMmSfJa6sC0NVdwnpfBwrh28gHsHZNd0DhEZMQ9RNgTLUbxTfMdmIKXret9jJG0WI6Hc5x3ODsPlIYWYduG0XcOkoLkiLu8uRzsIKSjZYTSIs5xppz2ILSSbBf5B9mOxG3eCKrQFfteQ/U8KFNY6mj7STg2qbTRUs+HMHFkuSIyT0='}}]}

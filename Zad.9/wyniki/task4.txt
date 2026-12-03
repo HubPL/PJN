@@ -1,0 +1,39 @@
+$ python main.py --task 4
+=== Zadanie 4 ===
+
+User: My name is John
+
+
+> Entering new AgentExecutor chain...
+/private/tmp/claude-501/s/043245061455/scratchpad/venvB/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+[{'type': 'text', 'text': 'Nice to meet you, John! How can I help you today?', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3sCSiIQMorTQ8nwOm1b99iqxyH57eHNoxSNclFNjImGuBn0iqQWzzxeFOfqrTJl6UKuSH+MRSHMZj36/MHLClOcp2QL4XjDP7zd5vAbybxxSgXHVHNcjyCYvZ6jVANXEboJlP+tlrWXJLGNwMsKWUbkpBK9W3TqKChgaCHpK9eBZTN1tzTewoIJWJ5BmWPkBYhA4575nPSBTk6mrio='}}]
+
+> Finished chain.
+Bob: Nice to meet you, John! How can I help you today?
+
+User: I live in Berlin
+
+
+> Entering new AgentExecutor chain...
+[{'type': 'text', 'text': 'Berlin is a fantastic city! Have you lived there long, John? Let me know if you ever need recommendations for local spots, info on the weather, or anything else.', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3tPOVhuN3tdfbUR3xPQFB0RAzLNGXMcZ6XS/2FOOKlAdP9Aira22Ehf8F6kBxDMUgrMYDCvAnt+oLDNYkhkNbCa7FfvBHFW7u0wLlaANcv1Ube+fZh39Q3644hLMpt/HzFCG1c7HIzsXcshxQTPM+pqbVIVk5zUh24xZVHSwgtamVGLhf6nJcgGNYsfsJ/wTszaJ8y8fxxlKPyBvCE='}}]
+
+> Finished chain.
+Bob: Berlin is a fantastic city! Have you lived there long, John? Let me know if you ever need recommendations for local spots, info on the weather, or anything else.
+
+User: Where do I live and what is my name?
+
+
+> Entering new AgentExecutor chain...
+[{'type': 'text', 'text': 'You live in Berlin, and your name is John!', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3v38Okisf1dLV7RkhyZHkKBpW9NO7LMjK2naSmjHYD3v+nmiNrgXkdAdlRFQMAAIcSA1zVZWQTcPzXtMLgSQ4AtFwZdVumqiu2PGnajFbVdsUsrGOfyhaeqTEPQmo4zfQaN9Edzk2b/ya9+9eTnPrHnpX74+7Gp3GmdmuPTixKDV4p4RyymZjSghD3O3nDTyF8R1mJrZIR6Zs9JSOs='}}]
+
+> Finished chain.
+Bob: You live in Berlin, and your name is John!
+
+=== Pamięć agenta (chat_history) ===
+User: My name is John
+Bob: Nice to meet you, John! How can I help you today?
+User: I live in Berlin
+Bob: Berlin is a fantastic city! Have you lived there long, John? Let me know if you ever need recommendations for local spots, info on the weather, or anything else.
+User: Where do I live and what is my name?
+Bob: You live in Berlin, and your name is John!

@@ -1,0 +1,58 @@
+$ python main.py --task 5
+=== Zadanie 5 ===
+
+User: Remind me to buy milk
+
+
+> Entering new AgentExecutor chain...
+/private/tmp/claude-501/s/043245061455/scratchpad/venvB/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+[{'type': 'text', 'text': "I'll remember to remind you to buy milk! (Though just as a heads-up, I can't send push notifications, so make sure to write it down too!)", 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3tLTDYf4jZj/XoMaWtz2MG9QMUweY0WlP8NUEtzdp2lnvsTZ05ylAB9hGV3AkjJPAxvy/42JyLV+7MLOtn07tc1on79sxit8cxHtVUOfZqQD3dm/G5uqFKxMW9cfwwsZ2y8ZGVIlyxfgdLMcihOaPbrug4In7ocGilFd5p06D90nGGZzv+W9b2stzLlKCnA0eT8RULrzOLHAl3khfU='}}]
+
+> Finished chain.
+Bob: I'll remember to remind you to buy milk! (Though just as a heads-up, I can't send push notifications, so make sure to write it down too!)
+
+User: Tell me about Python programming
+
+
+> Entering new AgentExecutor chain...
+[{'type': 'text', 'text': "Python is a popular, high-level, general-purpose programming language. Created by Guido van Rossum and first released in 1991, Python's design philosophy emphasizes code readability with the notable use of significant indentation.\n\nHere are a few key things to know about Python:\n\n* **Easy to Learn and Read:** Python's syntax is clean and resembles plain English, making it an excellent language for beginners and efficient for experienced developers.\n* **Versatile:** It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.\n* **Extensive Ecosystem:** Python has a massive standard library and thousands of third-party packages available via PyPI (Python Package Index). This makes it dominant in fields such as:\n  * **Data Science & Machine Learning:** (using libraries like NumPy, Pandas, TensorFlow, and PyTorch)\n  * **Web Development:** (using frameworks like Django and Flask)\n  * **Automation & Scripting:** (for automating repetitive tasks, web scraping, and system administration)\n  * **Software Prototyping:** (building quick proofs of concept)\n* **Interpreted Language:** Python code is executed line by line by an interpreter, which makes debugging easier, though it can sometimes run slower than compiled languages like C or C++.\n\nIs there a specific area of Python you'd like to explore, such as learning resources, basic syntax, or a particular use case?", 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3vGjRFhoGP2lUplxpzv31HgGjlmeahE72s7GgmktKO4Kwy0kK3Os4gsNf65PkIRlKeFpuxGox1PmGkskDm6BNl9oxP02HnDZn2tS7v0tk2FSSQkQQs79+WTbqOEk+qxKYQypv/ERJPwSXWU+O5RHPl5j7JXoD/OcnaHBxSZLzivNTzDcdZS2rU3PVRR2EHPWFa8CBOdysE6Vebi1g0='}}]
+
+> Finished chain.
+Bob: Python is a popular, high-level, general-purpose programming language. Created by Guido van Rossum and first released in 1991, Python's design philosophy emphasizes code readability with the notable use of significant indentation.
+
+Here are a few key things to know about Python:
+
+* **Easy to Learn and Read:** Python's syntax is clean and resembles plain English, making it an excellent language for beginners and efficient for experienced developers.
+* **Versatile:** It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
+* **Extensive Ecosystem:** Python has a massive standard library and thousands of third-party packages available via PyPI (Python Package Index). This makes it dominant in fields such as:
+  * **Data Science & Machine Learning:** (using libraries like NumPy, Pandas, TensorFlow, and PyTorch)
+  * **Web Development:** (using frameworks like Django and Flask)
+  * **Automation & Scripting:** (for automating repetitive tasks, web scraping, and system administration)
+  * **Software Prototyping:** (building quick proofs of concept)
+* **Interpreted Language:** Python code is executed line by line by an interpreter, which makes debugging easier, though it can sometimes run slower than compiled languages like C or C++.
+
+Is there a specific area of Python you'd like to explore, such as learning resources, basic syntax, or a particular use case?
+
+User: Tell me about the Eiffel Tower
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `wiki-search` with `{'topic': 'Eiffel Tower'}`
+
+
+[wiki-search] Szukam w Wikipedii: Eiffel Tower
+The Eiffel Tower (  EYE-fəl; French: Tour Eiffel [tuʁ ɛfɛl] ) is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.
+
+Locally nicknamed "La dame de fer" (French for "Iron Lady") for its use of wrought iron, it was constructed as the centrepiece of the 1889 World's Fair, and to crown the centennial anniversary of the French Revolution.[{'type': 'text', 'text': 'Hello! I am Bob. Here is what I can tell you about the Eiffel Tower based on its history and design:\n\n* **Location:** It is a famous wrought-iron lattice tower located on the Champ de Mars in Paris, France.\n* **Namesake & Builders:** It is named after the engineer Gustave Eiffel, whose company designed and built the tower between 1887 and 1889. Locally, it is nicknamed *"La dame de fer"* (The Iron Lady).\n* **Purpose:** It was originally constructed as the entrance arch and centerpiece for the 1889 World\'s Fair (*Exposition Universelle*), held to celebrate the centennial of the French Revolution.\n* **Cultural Impact:** Initially criticized by some of France\'s leading artists and intellectuals for its design, it has since become a global cultural icon of France and one of the most recognizable structures in the world. \n\nLet me know if you would like to know more about its height, visitor statistics, or construction!', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3vZUD3SXf8tP97Ukycwek6aeiFQHv3xPzG9UDTo4Hdbw/4dRscr+DtZf20DobfgF0tUcvSgUtDU5tIuNmNxFr3EuN1qGGXaTvWorIpHBn8tbssQ1SYA435nRaTAC1IzejUz4OZGYdq07MTDNoCeliH80ho+92RQKk/rh5GgqO2dtttFP7kKR1B/+CfZMI/i63DPIVOt1WpWYZYXJ7o='}}]
+
+> Finished chain.
+Bob: Hello! I am Bob. Here is what I can tell you about the Eiffel Tower based on its history and design:
+
+* **Location:** It is a famous wrought-iron lattice tower located on the Champ de Mars in Paris, France.
+* **Namesake & Builders:** It is named after the engineer Gustave Eiffel, whose company designed and built the tower between 1887 and 1889. Locally, it is nicknamed *"La dame de fer"* (The Iron Lady).
+* **Purpose:** It was originally constructed as the entrance arch and centerpiece for the 1889 World's Fair (*Exposition Universelle*), held to celebrate the centennial of the French Revolution.
+* **Cultural Impact:** Initially criticized by some of France's leading artists and intellectuals for its design, it has since become a global cultural icon of France and one of the most recognizable structures in the world. 
+
+Let me know if you would like to know more about its height, visitor statistics, or construction!

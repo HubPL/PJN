@@ -1,0 +1,50 @@
+$ python main.py --task 6
+=== Zadanie 6 ===
+User: Please load and summarize the PDF file: example.pdf
+
+
+> Entering new AgentExecutor chain...
+/private/tmp/claude-501/s/043245061455/scratchpad/venvB/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+Invoking: `load-pdf` with `{'file_name': 'example.pdf'}`
+
+
+[load-pdf] Wczytuję: example.pdf
+[load-pdf] Stron: 1, znaków: 1300
+Who Moved My Cheese? 
+An A-Mazing Way To Deal With Change In Your Work 
+And In Your Life 
+ 
+Who Moved My Cheese? is a simple parable that reveals profound truths 
+about change. It is an amusing and enlightening story of four characters who 
+live in a 'Maze' and look for 'Cheese' to nourish them and make them happy. 
+ 
+Two are mice named Sniff and Scurry. And two are little people' - beings the 
+size of mice who look and act a lot like people. Their names are Hem and 
+Haw. 'Cheese' is a metaphor for what you want to have in life - whether it's a 
+good job, a loving relationship, money, a possession, good health, or spiritual 
+peace of mind. And 'The Maze' is where you look for what you want - the 
+organization you work in, or the family or community you live in. 
+ 
+In the story, the characters are faced with unexpected change. Eventually, 
+one of them deals with it successfully, and writes what he has learned from 
+his experience on the maze walls. 
+ 
+When you come to see 'The Handwriting on the Wall', you can discover for 
+yourself how to deal with change, so that you can enjoy less stress and more 
+success (however you define it) in your work and in your life.   
+ 
+Written for all ages, this story takes less than an hour to read, but its unique 
+insights can last for a lifetime.
+Invoking: `summarize-text` with `{'text': "Who Moved My Cheese? \nAn A-Mazing Way To Deal With Change In Your Work \nAnd In Your Life \n \nWho Moved My Cheese? is a simple parable that reveals profound truths \nabout change. It is an amusing and enlightening story of four characters who \nlive in a 'Maze' and look for 'Cheese' to nourish them and make them happy. \n \nTwo are mice named Sniff and Scurry. And two are little people' - beings the \nsize of mice who look and act a lot like people. Their names are Hem and \nHaw. 'Cheese' is a metaphor for what you want to have in life - whether it's a \ngood job, a loving relationship, money, a possession, good health, or spiritual \npeace of mind. And 'The Maze' is where you look for what you want - the \norganization you work in, or the family or community you live in. \n \nIn the story, the characters are faced with unexpected change. Eventually, \none of them deals with it successfully, and writes what he has learned from \nhis experience on the maze walls. \n \nWhen you come to see 'The Handwriting on the Wall', you can discover for \nyourself how to deal with change, so that you can enjoy less stress and more \nsuccess (however you define it) in your work and in your life.   \n \nWritten for all ages, this story takes less than an hour to read, but its unique \ninsights can last for a lifetime."}`
+
+
+[summarize-text] Streszczam tekst (1300 znaków)
+*Who Moved My Cheese?* is a parable about four characters—mice Sniff and Scurry, and little people Hem and Haw—who navigate a "Maze" in search of "Cheese," which represents what they want in life. When unexpected change disrupts their routine, they must learn how to adapt. Ultimately, one character successfully handles the transition and leaves behind lessons on the walls. The story teaches readers of all ages how to embrace change to achieve less stress and greater success.[{'type': 'text', 'text': 'Here is a summary of **example.pdf**:\n\n*Who Moved My Cheese?* is a parable about four characters—mice Sniff and Scurry, and little people Hem and Haw—who navigate a "Maze" in search of "Cheese," which represents what they want in life. When unexpected change disrupts their routine, they must learn how to adapt. Ultimately, one character successfully handles the transition and leaves behind lessons on the walls. The story teaches readers of all ages how to embrace change to achieve less stress and greater success.', 'index': 0, 'extras': {'signature': 'EqQBCqEBAVjVB3tQXgrqEX9A1UsL3YUJTD+9DuSSWptfpw6RnaaedSU5FmZacAvlB42xUmPXyi6ugZSVW5phin95AXVy6jVGTXNy/yEhxbAjMQxFXSpYgtZF6+HlYp8rL2cqBYzrZdtzMMFscqIvNn0eWBbO/SHFd4R3sPtYH/KBIHCQIQEq6tK4ca2GW/UJTUG7L+ulkbHx2y0BykTU5E5qMhzg7pM='}}]
+
+> Finished chain.
+
+Bob: Here is a summary of **example.pdf**:
+
+*Who Moved My Cheese?* is a parable about four characters—mice Sniff and Scurry, and little people Hem and Haw—who navigate a "Maze" in search of "Cheese," which represents what they want in life. When unexpected change disrupts their routine, they must learn how to adapt. Ultimately, one character successfully handles the transition and leaves behind lessons on the walls. The story teaches readers of all ages how to embrace change to achieve less stress and greater success.
